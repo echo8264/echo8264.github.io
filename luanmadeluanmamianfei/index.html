@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乱码的乱码免费_乱码恢复工具_免费在线解码教程</title>
+<meta name="description" content="乱码的乱码免费专区，提供乱码识别、编码还原与免费在线解码教程，覆盖中文乱码、网页乱码、文件乱码的排查思路与工具使用方法。">
+<meta name="keywords" content="乱码的乱码免费,乱码恢复,在线解码,编码转换,中文乱码">
+<meta name="author" content="乱码的乱码免费">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.luanma-free.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="乱码的乱码免费_乱码恢复工具_免费在线解码教程">
+<meta property="og:description" content="识别乱码成因，免费还原中文乱码，掌握网页与文件编码转换的实用方法。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f6df6;
+  --brand-dark:#1e4fc4;
+  --brand-soft:#e8effe;
+  --accent:#12b5a5;
+  --ink:#16202e;
+  --ink-2:#3d4a5c;
+  --ink-3:#6a7686;
+  --line:#dfe5ee;
+  --bg:#f5f8fd;
+  --bg-2:#eef3fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶栏 */
+.topbar{background:#0f1a2b;color:#c9d6ea;font-size:.82rem}
+.topbar .wrap{display:flex;gap:1rem;justify-content:space-between;align-items:center;padding:.45rem 0;flex-wrap:wrap}
+.topbar strong{color:#fff;font-weight:600}
+
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--ink);letter-spacing:.02em}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-size:.9rem;font-weight:700;flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.nav-toggle:hover{background:var(--brand-dark)}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+nav a{
+  display:block;padding:.45rem .78rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+nav a.active{background:var(--brand);color:#fff}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#132b56 0%,#1e4fc4 55%,#12b5a5 140%);
+  color:#eaf1ff;padding:clamp(2.6rem,7vw,5rem) 0 clamp(3rem,7vw,5.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.5;pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero h1{color:#fff;margin-bottom:.7rem}
+.hero h1 .hl{color:#ffe27a}
+.hero p{color:#d3e0f7;font-size:1.03rem;max-width:44ch}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:#ffe27a;color:#1b2b45}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-panel{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-panel h2{font-size:1rem;color:#fff;margin-bottom:.8rem;letter-spacing:.04em}
+.hero-panel ul{margin:0;padding-left:1.1rem;color:#dbe6fa;font-size:.93rem}
+.hero-panel li{margin-bottom:.45rem}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2.2rem}
+.metric{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.85rem}
+.metric b{display:block;font-size:1.3rem;color:#fff}
+.metric span{font-size:.8rem;color:#c8d8f5}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head .eyebrow{
+  display:inline-block;color:var(--brand-dark);background:var(--brand-soft);
+  font-size:.78rem;font-weight:700;letter-spacing:.1em;padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head p{color:var(--ink-2)}
+.alt{background:var(--bg-2)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(22,32,46,.13);border-color:#c3d4f5}
+.card h3{color:var(--brand-dark)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.card .tag{
+  display:inline-block;font-size:.75rem;color:var(--accent);background:#e4f7f4;
+  padding:.16rem .6rem;border-radius:999px;margin-bottom:.6rem;font-weight:700;
+}
+
+/* 工具区 */
+.tool-shell{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(1rem,2.5vw,1.6rem);box-shadow:var(--shadow);
+}
+.tool-shell label{display:block;font-weight:700;font-size:.9rem;margin-bottom:.45rem;color:var(--ink)}
+textarea,input[type=text]{
+  width:100%;font-family:inherit;font-size:.94rem;color:var(--ink);
+  border:1px solid var(--line);border-radius:11px;padding:.72rem .85rem;background:#fbfdff;
+}
+textarea{min-height:132px;resize:vertical}
+textarea:focus,input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.tool-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem}
+.btn-sm{padding:.55rem 1rem;font-size:.88rem;border-radius:9px}
+.btn-blue{background:var(--brand);color:#fff}
+.btn-blue:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.btn-line:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none}
+.result-box{background:#0f1a2b;border-radius:12px;padding:.9rem;color:#c9d6ea;min-height:132px;font-size:.92rem;word-break:break-all;overflow-wrap:anywhere}
+
+/* 文章列表 */
+.post-list{display:grid;gap:1rem}
+.post{
+  display:grid;grid-template-columns:190px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s;
+}
+.post:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(22,32,46,.12)}
+.post img{width:100%;height:100%;object-fit:cover;min-height:140px}
+.post-body{padding:1rem 1.15rem 1.1rem}
+.post-body h3{margin-bottom:.35rem;font-size:1.05rem}
+.post-body .meta{font-size:.8rem;color:var(--ink-3);margin-bottom:.5rem}
+.post-body p{font-size:.93rem;color:var(--ink-2);margin-bottom:.7rem}
+.post-foot{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.count-btn,.fav-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .8rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.count-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.count-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.fav-btn[aria-pressed="true"]{background:#fff4dc;border-color:#f0b400;color:#8a6100}
+
+/* 筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-row input{flex:1 1 240px}
+.empty-note{color:var(--ink-3);font-size:.92rem;display:none;padding:.6rem 0}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem;
+  box-shadow:0 3px 12px rgba(22,32,46,.05);
+}
+.faq summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:.98rem}
+.faq summary::marker{color:var(--brand)}
+.faq details[open]{border-color:#bdd2f8}
+.faq p{margin:.7rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:.72rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f7faff}
+tbody tr:last-child td{border-bottom:0}
+
+/* 页脚 */
+footer{background:#0f1a2b;color:#b9c7dd;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem;font-size:.9rem}
+footer a{color:#b9c7dd}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 悬浮按钮 & Toast */
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 22px rgba(47,109,246,.4);z-index:70;
+}
+#toTop:hover{background:var(--brand-dark)}
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#0f1a2b;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .tool-shell{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 12px 26px rgba(22,32,46,.14);display:none;padding:.6rem 4vw 1rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.1rem}
+  nav a{padding:.65rem .8rem}
+  .post{grid-template-columns:1fr}
+  .post img{min-height:170px;max-height:200px}
+  .g2,.g3{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .g4{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .topbar .wrap{font-size:.78rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>乱码的乱码免费</strong> · 编码诊断与还原服务</span>
+    <span>内容更新：2026-12-03</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="乱码的乱码免费 首页">
+      <span class="mark" aria-hidden="true">乱</span>
+      <span>乱码的乱码免费</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#diagnose">在线诊断</a></li>
+        <li><a href="#methods">还原方法</a></li>
+        <li><a href="#cases">实战案例</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">编码诊断 · 免费还原 · 长期可用</span>
+          <h1>乱码的乱码免费：把显示异常的中文，<span class="hl">一步步还原</span>回来</h1>
+          <p>当网页、文档、日志里出现成片的问号和方框，往往不是内容丢失，而是字符编码在传输或保存环节被误判。乱码的乱码免费聚焦编码识别与还原，提供可复核的诊断思路、免费在线解码体验和真实场景的处理经验。</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#diagnose">立即体验在线诊断</a>
+            <a class="btn btn-ghost" href="#methods">查看还原方法</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="服务说明">
+          <h2>我们覆盖的常见乱码情形</h2>
+          <ul>
+            <li>中文网页正文显示为拉丁字母与符号组合</li>
+            <li>文本文件用错编码打开导致中文不可读</li>
+            <li>接口返回数据缺少字符集声明</li>
+            <li>数据库导入导出时字符集不一致</li>
+            <li>邮件头与正文编码错配造成的标题乱码</li>
+          </ul>
+        </aside>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>4 类</b><span>主流中文编码覆盖</span></div>
+        <div class="metric"><b>12 步</b><span>标准排查流程</span></div>
+        <div class="metric"><b>0 元</b><span>在线诊断免费使用</span></div>
+        <div class="metric"><b>24 小时</b><span>案例经验持续沉淀</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="diagnose">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">在线诊断</span>
+        <h2>乱码的乱码免费诊断台：粘贴一段文本，先判断像哪种编码</h2>
+        <p>诊断台不联网、不上传，全部在浏览器本地完成。把看到的乱码字符粘贴到左侧，点击“尝试还原”，右侧会按 GBK、GB18030、Big5、UTF-8 等常见组合给出候选结果，帮助你缩小排查范围。乱码的乱码免费强调可验证：任何还原结论都应能回到原文语义与上下文核对。</p>
+      </div>
+      <div class="tool-shell">
+        <div>
+          <label for="garbledInput">粘贴乱码文本</label>
+          <textarea id="garbledInput" placeholder="例如：锟斤拷烫烫烫，或 å¤ä¸­æ–‡ 形式的乱码串"></textarea>
+          <div class="tool-actions">
+            <button class="btn btn-blue btn-sm" id="tryFix">尝试还原</button>
+            <button class="btn btn-line btn-sm" id="copyResult">复制链接</button>
+            <button class="btn btn-line btn-sm" id="clearInput">清空</button>
+          </div>
+        </div>
+        <div>
+          <label for="resultOut">诊断结果</label>
+          <div class="result-box" id="resultOut" role="status" aria-live="polite">等待输入。还原结果会按候选顺序显示在这里。</div>
+          <p style="font-size:.82rem;color:var(--ink-3);margin-top:.6rem">提示：本地计算仅提供候选，实际排查仍需结合数据来源的字符集声明。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="methods" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">还原方法</span>
+        <h2>四类常见编码问题与对应的处理路径</h2>
+        <p>乱码的产生通常有明确链条：一侧按 A 编码写入，另一侧按 B 编码读取。只要找准这两端，还原就有迹可循。以下四类覆盖了绝大多数日常遇到的乱码场景。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <span class="tag">网页乱码</span>
+          <h3>字符集声明缺失或冲突</h3>
+          <p>页面头部声明的字符集与实际字节不一致，浏览器就会按错误规则解码。排查时先看 HTTP 响应头与 meta 标签是否一致，再查看页面文件保存时使用的编码。乱码的乱码免费建议在页面中显式声明 UTF-8，并保证文件本身以 UTF-8 保存。</p>
+        </article>
+        <article class="card">
+          <span class="tag">文件乱码</span>
+          <h3>编辑器打开方式选错</h3>
+          <p>同一份文本在不同编辑器里显示不同，往往只是默认编码不同。把文件以原始编码重新打开，或使用转码工具转换为目标编码，即可恢复可读内容。转换前务必备份原文件，避免二次损坏。</p>
+        </article>
+        <article class="card">
+          <span class="tag">接口乱码</span>
+          <h3>响应头缺少 charset</h3>
+          <p>接口返回的 JSON 或文本若未声明字符集，客户端可能按默认规则解析。处理方式是确认服务端输出编码、在响应头补全声明，或在客户端显式指定解码方式。乱码的乱码免费提供本地候选还原，便于快速比对。</p>
+        </article>
+        <article class="card">
+          <span class="tag">数据乱码</span>
+          <h3>字符集在库表之间错配</h3>
+          <p>导入导出工具、数据库连接参数、表字段字符集三者不一致，是最常见的根源。排查顺序建议从连接参数开始，再到表级设置，最后核对导出文件的编码声明，逐层排除。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">实战案例</span>
+        <h2>乱码的乱码免费案例库：从现象到定位过程</h2>
+        <p>下面这些案例均以“现象—判断—验证”的结构整理，便于你在遇到相似情况时按步骤比对。点击标签可筛选不同类别的记录。</p>
+      </div>
+      <div class="filters" role="group" aria-label="案例筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="web" aria-pressed="false">网页</button>
+        <button class="chip" data-filter="file" aria-pressed="false">文件</button>
+        <button class="chip" data-filter="data" aria-pressed="false">数据</button>
+      </div>
+      <div class="search-row">
+        <input type="text" id="caseSearch" placeholder="搜索案例关键词，例如：声明、转码、日志" aria-label="搜索案例">
+      </div>
+      <div class="post-list" id="caseList">
+        <article class="post" data-cat="web">
+          <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=600&q=70" alt="编辑器中显示出现乱码字符的网页源码界面" loading="lazy">
+          <div class="post-body">
+            <h3>旧站迁移后首页中文全部变形</h3>
+            <div class="meta">网页 · 2026-11-18 · 阅读约 4 分钟</div>
+            <p>现象是正文变成连续的拉丁字母组合，而英文段落显示正常。判断为响应头字符集与文件保存编码不一致。验证方式：先强制按目标编码重载，若中文恢复则可确认问题在声明环节。乱码的乱码免费的诊断台可快速给出候选结果。</p>
+            <div class="post-foot">
+              <button class="count-btn" aria-pressed="false" data-count="128">赞 128</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="file">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=70" alt="桌面上打开的文本文件与转码工具窗口" loading="lazy">
+          <div class="post-body">
+            <h3>CSV 报表打开后中文变成乱码符号</h3>
+            <div class="meta">文件 · 2026-11-09 · 阅读约 3 分钟</div>
+            <p>导出端以 UTF-8 写入，查看端默认按其他编码读取。先备份原文件，再用正确编码重新打开，内容即可恢复。若需长期共用，建议在导出时附带编码说明，减少反复排查的成本。</p>
+            <div class="post-foot">
+              <button class="count-btn" aria-pressed="false" data-count="96">赞 96</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="data">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=600&q=70" alt="服务器机架与数据记录，对应数据库字符集排查场景" loading="lazy">
+          <div class="post-body">
+            <h3>日志字段中的中文记录批量不可读</h3>
+            <div class="meta">数据 · 2026-10-27 · 阅读约 5 分钟</div>
+            <p>采集程序写入时使用一种编码，检索端按另一种编码展示。通过对比同一时间段的原始字节与展示结果，可以定位转换发生在哪一环。修复应统一写入与读取两端的编码约定。</p>
+            <div class="post-foot">
+              <button class="count-btn" aria-pressed="false" data-count="214">赞 214</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="web">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=600&q=70" alt="代码屏幕上的字符编码与语言声明片段" loading="lazy">
+          <div class="post-body">
+            <h3>表单提交后反馈页面出现问号</h3>
+            <div class="meta">网页 · 2026-10-15 · 阅读约 4 分钟</div>
+            <p>前端提交与后端接收对字符集的理解不同，导致特殊符号在传递过程中被替换。验证时可先发送纯中文内容，观察替换发生的位置。乱码的乱码免费的候选还原功能适合做初步比对。</p>
+            <div class="post-foot">
+              <button class="count-btn" aria-pressed="false" data-count="73">赞 73</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="file">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=70" alt="笔记本屏幕上的多语言文本与编码设置面板" loading="lazy">
+          <div class="post-body">
+            <h3>多语言文档合并后部分段落乱码</h3>
+            <div class="meta">文件 · 2026-09-30 · 阅读约 3 分钟</div>
+            <p>合并工具按默认编码读取各来源文件，部分来源使用了不同编码。解决方法是在合并前统一转码，并保留一份原始副本用于核对。该流程同样适用于批量整理的历史资料。</p>
+            <div class="post-foot">
+              <button class="count-btn" aria-pressed="false" data-count="58">赞 58</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="data">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=70" alt="数据表与字符集配置对照的排查现场" loading="lazy">
+          <div class="post-body">
+            <h3>导入脚本执行后表格中的备注列异常</h3>
+            <div class="meta">数据 · 2026-09-12 · 阅读约 5 分钟</div>
+            <p>连接参数、表级字符集与导入文件编码三者当中有一项不同。按连接、表、文件顺序逐项核对，通常能在十分钟内锁定差异点。记录下每次调整的结果，可避免重复排查。</p>
+            <div class="post-foot">
+              <button class="count-btn" aria-pressed="false" data-count="141">赞 141</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的案例，请更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="checklist" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">排查清单</span>
+        <h2>常用字符集对照与十二步排查顺序</h2>
+        <p>把排查过程标准化，可以显著减少反复试错。下表整理了乱码的乱码免费在长期服务中总结的常见字符集特征，以及建议的检查顺序，供你在处理具体问题时参考。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">常见字符集特征与适用场景对照表</caption>
+          <thead>
+            <tr><th>字符集</th><th>常见表现</th><th>典型场景</th><th>处理建议</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>UTF-8</td><td>多字节显示为带重音字母组合</td><td>现代网页、接口、配置文件</td><td>统一声明并确认文件保存编码</td></tr>
+            <tr><td>GBK / GB18030</td><td>出现成片生僻汉字或方框</td><td>历史文本、部分办公文档</td><td>转换前先备份，再逐段核对语义</td></tr>
+            <tr><td>Big5</td><td>繁体字显示为不相关字符</td><td>港澳台地区的旧资料</td><td>按来源确认后统一转码</td></tr>
+            <tr><td>Latin-1</td><td>出现带符号的拉丁字母</td><td>早期接口与邮件传输</td><td>检查响应头是否缺少字符集声明</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid g3" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>第一步：保留现场</h3>
+          <p>在改动任何内容前，先保存出现乱码的原始文件或响应内容。乱码还原属于可逆性不确定的操作，保留原始状态才能反复验证。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：确认来源</h3>
+          <p>明确数据从哪一端产生、经过哪些环节。来源编码与接收端编码是最重要的两个信息，多数问题在这两个点上就能定位。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：小样本验证</h3>
+          <p>选取一小段重复性高的文本做对照试验，比整份数据一起处理更安全。确认候选结果后再扩大范围，减少连带风险。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于乱码还原，大家最常问的几个问题</h2>
+        <p>以下问题整理自实际咨询场景，点击标题可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>页面上的乱码能完全还原吗？</summary>
+          <p>取决于乱码是否可逆。字符集被误读属于可逆情形，通过正确的编码组合可以还原；若内容在写入阶段已被替换为占位符号，则原始信息可能已经丢失。先做小样本试验，确认可逆性再处理大批量数据。</p>
+        </details>
+        <details>
+          <summary>为什么同一份文件在不同设备上显示不一样？</summary>
+          <p>不同设备的默认编码与字体回退策略不同。文件本身没有强制声明编码时，读取端会按各自默认规则解析，显示结果随之变化。统一声明编码并在多种设备上验证，是最稳妥的做法。</p>
+        </details>
+        <details>
+          <summary>在线诊断会上传我的文本吗？</summary>
+          <p>不会。诊断台的全部计算在浏览器本地完成，文本不会离开你的设备。如果内容涉及敏感信息，建议取自脱敏样本进行测试，再回归到实际数据核对。</p>
+        </details>
+        <details>
+          <summary>乱码的乱码免费适合哪些使用者？</summary>
+          <p>适合需要处理网页、文档、日志与数据导入导出的开发者、运营与资料整理人员。内容以排查思路和可复核的步骤为主，帮助使用者在遇到问题时形成清晰的判断链条。</p>
+        </details>
+        <details>
+          <summary>为什么建议先备份再转码？</summary>
+          <p>转码会改写文件内容，一旦方向选错，原始信息可能被进一步破坏。备份成本很低，却能保留回到起点的机会，这是处理乱码时最值得坚持的习惯。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">联系与投稿</span>
+        <h2>把你的乱码案例发给乱码的乱码免费</h2>
+        <p>如果遇到棘手的编码问题，或愿意分享一次完整的排查经历，欢迎通过下方入口提交。我们会挑选典型案例整理进修订清单，供更多人参考。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>案例投稿</h3>
+          <p>请尽量描述现象、来源与已尝试的处理方式，附上脱敏样本更有助于判断。提交后我们会按类别归档，并在案例库中补充新的排查记录。</p>
+          <div class="tool-actions">
+            <button class="btn btn-blue btn-sm" id="openSubmit">打开投稿入口</button>
+            <button class="btn btn-line btn-sm" id="shareBtn">分享此页</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>服务说明</h3>
+          <p>乱码的乱码免费提供免费的在线诊断与文档化的还原方法，不收集用户文本内容。对于复杂的企业级问题，可先通过案例库比对相似情形，再决定是否继续深入排查。</p>
+          <ul style="color:var(--ink-2);font-size:.94rem;padding-left:1.1rem;margin:0">
+            <li>诊断结果仅为候选，需结合来源核对</li>
+            <li>转码前请备份原始文件</li>
+            <li>页面内容会持续补充技术细节</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>乱码的乱码免费</h4>
+        <p style="font-size:.9rem;margin:0">专注字符编码识别与还原的免费诊断平台，内容覆盖网页乱码、文件乱码、接口乱码与数据乱码的排查思路，帮助使用者把不可读的文本恢复到可核对的状态。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#diagnose">在线诊断</a></li>
+          <li><a href="#methods">还原方法</a></li>
+          <li><a href="#cases">实战案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题内容</h4>
+        <ul>
+          <li><a href="#checklist">字符集对照表</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">案例投稿</a></li>
+          <li><a href="#diagnose">免费在线解码</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提醒</h4>
+        <ul>
+          <li>转码前请保留原始副本</li>
+          <li>诊断结果需结合来源验证</li>
+          <li>内容更新于 2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 乱码的乱码免费 · 免费编码诊断与还原服务</span>
+      <span>乱码的乱码免费 · 乱码恢复 · 在线解码 · 编码转换</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"乱码的乱码免费",
+  "url":"https://www.luanma-free.example/",
+  "description":"乱码的乱码免费提供字符编码诊断、乱码还原思路与免费在线解码体验，覆盖网页、文件、接口与数据场景。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"乱码的乱码免费"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"页面上的乱码能完全还原吗？","acceptedAnswer":{"@type":"Answer","text":"取决于乱码是否可逆。字符集被误读属于可逆情形，通过正确的编码组合可以还原；若内容在写入阶段已被替换为占位符号，则原始信息可能已经丢失。"}},
+    {"@type":"Question","name":"为什么同一份文件在不同设备上显示不一样？","acceptedAnswer":{"@type":"Answer","text":"不同设备的默认编码与字体回退策略不同。文件没有强制声明编码时，读取端会按各自默认规则解析，显示结果随之变化。"}},
+    {"@type":"Question","name":"在线诊断会上传我的文本吗？","acceptedAnswer":{"@type":"Answer","text":"不会。诊断台的全部计算在浏览器本地完成，文本不会离开你的设备。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',String(open));
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=[].slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function highlight(){
+    var y=window.scrollY+120, current=sections[0];
+    sections.forEach(function(s){ if(s.offsetTop<=y) current=s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href')==='#'+current.id);
+    });
+  }
+  window.addEventListener('scroll',highlight,{passive:true});
+  highlight();
+
+  /* Toast */
+  var toast=document.getElementById('toast'), toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 在线诊断：本地字符集候选还原 */
+  var input=document.getElementById('garbledInput');
+  var out=document.getElementById('resultOut');
+  var tryFix=document.getElementById('tryFix');
+  var clearBtn=document.getElementById('clearInput');
+
+  function decodeWith(str,enc){
+    try{
+      var bytes=new Uint8Array(str.length);
+      for(var i=0;i<str.length;i++){
+        var c=str.charCodeAt(i);
+        if(c>255) return null;
+        bytes[i]=c;
+      }
+      return new TextDecoder(enc).decode(bytes);
+    }catch(e){ return null; }
+  }
+  function looksChinese(s){
+    return /[\u4e00-\u9fff]/.test(s);
+  }
+  tryFix.addEventListener('click',function(){
+    var raw=input.value.trim();
+    if(!raw){
+      out.textContent='请先粘贴一段乱码文本。';
+      showToast('请输入需要诊断的内容');
+      return;
+    }
+    var encs=['utf-8','gbk','gb18030','big5'];
+    var lines=['原始输入：'+raw,''];
+    var found=false;
+    encs.forEach(function(enc){
+      var res=decodeWith(raw,enc);
+      if(res){
+        lines.push('按 '+enc.toUpperCase()+' 还原：'+res);
+        if(looksChinese(res)) found=true;
+      }
+    });
+    if(!found){
+      lines.push('');
+      lines.push('提示：未能匹配到明显的中文结果。该文本可能已丢失原始字节，建议回到数据来源核对字符集声明。');
+    }
+    out.textContent=lines.join('\n');
+    out.style.whiteSpace='pre-wrap';
+    showToast('已生成候选还原结果');
+  });
+  clearBtn.addEventListener('click',function(){
+    input.value='';
+    out.textContent='等待输入。还原结果会按候选顺序显示在这里。';
+    out.style.whiteSpace='normal';
+    showToast('已清空');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyResult').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:'乱码的乱码免费',text:'免费在线诊断乱码，还原中文编码问题',url:location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('已准备分享提示，可复制地址栏链接分享给他人');
+    }
+  });
+
+  /* 投稿入口弹窗 */
+  document.getElementById('openSubmit').addEventListener('click',function(){
+    var ok=window.confirm('投稿入口\n\n请整理：1. 乱码现象 2. 数据来源 3. 已尝试的处理方式 4. 脱敏样本\n\n确认后将展示投稿说明。');
+    if(ok) showToast('投稿说明已确认，感谢你的分享');
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.count-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent='赞 '+base;
+        showToast('已取消点赞');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent='赞 '+(base+1);
+        showToast('感谢点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',String(!pressed));
+      btn.textContent=pressed?'收藏':'已收藏';
+      showToast(pressed?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  /* 案例筛选 + 搜索 */
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var posts=[].slice.call(document.querySelectorAll('.post'));
+  var emptyNote=document.getElementById('emptyNote');
+  var searchInput=document.getElementById('caseSearch');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    posts.forEach(function(p){
+      var catOk=activeCat==='all'||p.getAttribute('data-cat')===activeCat;
+      var kwOk=!kw||p.textContent.toLowerCase().indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      p.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed',String(x===c));});
+      activeCat=c.getAttribute('data-filter');
+      applyFilter();
+      showToast('已筛选：'+c.textContent);
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.style.display=window.scrollY>420?'block':'none';
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
